@@ -1,0 +1,18 @@
+#pragma once
+
+#define WIN32_LEAN_AND_MEAN
+#include <Windows.h>
+#include <windowsx.h>
+
+////////////////////////////////////////////////////////////////////////
+
+namespace screen
+{
+	extern int tile_size;
+
+	////////////////////////////////////////////////////////////////////////
+
+	void init();
+	void cleanup();
+	void render(HDC h_dc);
+}

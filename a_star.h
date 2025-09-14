@@ -1,0 +1,34 @@
+#pragma once
+
+namespace astar
+{
+	enum class State
+	{
+		not_started,
+		in_progress,
+		completed,
+	};
+
+	////////////////////////////////////////////////////////////////////////
+
+	struct Node
+	{
+		int x;
+		int y;
+		int g;
+		int h;
+		int parent_x;
+		int parent_y;
+	};
+
+	////////////////////////////////////////////////////////////////////////
+
+	extern State state;
+
+	////////////////////////////////////////////////////////////////////////
+
+	void init();
+	void clear();
+	void start();
+	void next_step();
+}
